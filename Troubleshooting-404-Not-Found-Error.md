@@ -1,6 +1,6 @@
 ## On Prem Setup
 
-TL;DR Take a look at the [checklist](#on prem setup checklist)
+TL;DR Take a look at the [checklist](#on-prem-setup-checklist)
 
 especially if using sharded gateways. 
 
@@ -25,7 +25,7 @@ Check the gateway logs afterwards to reveal if Tyk is receiving the requests at 
 
 ## Cloud Setup
 
-TL;DR Take a look at the [checklist](#cloud setup checklist)
+TL;DR Take a look at the [checklist](#cloud-setup-checklist)
 
 ### Cloud Setup Checklist
 - Verify you are indeed calling the edge gateway/ingress and not the management endpoint. Check the `host` and the `port` values.
