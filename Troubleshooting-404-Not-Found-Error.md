@@ -10,7 +10,7 @@ If that doesn't help, can you enable [track_404_logs](https://tyk.io/docs/tyk-os
 
 Check the gateway logs afterwards to reveal if Tyk is receiving the requests at all and will provide further insight as to what the problem could be. You can also set [log_level](https://tyk.io/docs/tyk-oss-gateway/configuration/#log_level) to debug for verbose logs.
 
-### Checklist
+### On Prem Setup Checklist
 - Verify you are indeed calling the right endpoint on the gateway. Check the `host` and the `port` values.
 - Review your gateway configuration. Ensure your environment variables are not overriding the config file.
 - Inspect the list of APIs loaded on the gateway and confirm the desired API definition is present. Use the gateway REST API to reveal your API definition is loaded.
