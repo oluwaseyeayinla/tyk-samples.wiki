@@ -1,5 +1,7 @@
 ## On Prem Setup
 
+An On Prem setup could also mean that you have deployed Tyk the control plane of Tyk cloud but are using your own Gateways deployed in your environment of choice (onprem, cloudflare, Azure, AWS, GCP etc).
+
 TL;DR Take a look at the [checklist](#on-prem-setup-checklist)
 
 especially if using sharded gateways. 
